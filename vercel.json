@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "miorumatcha-dev.vercel.app"
+        }
+      ],
+      "destination": "https://miorumatcha.biz.id/:path*",
+      "permanent": true
+    }
+  ]
+}

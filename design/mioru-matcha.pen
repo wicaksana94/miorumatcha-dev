@@ -1,0 +1,3064 @@
+{
+  "version": "2.28",
+  "children": [
+    {
+      "type": "page",
+      "id": "page",
+      "name": "Landing Page",
+      "children": [
+        {
+          "type": "frame",
+          "id": "d9uaI",
+          "x": 0,
+          "y": 0,
+          "name": "Mioru Matcha Landing Page",
+          "width": 1440,
+          "fill": "$bg",
+          "layout": "vertical",
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "AVZrO",
+              "name": "Announcement Bar",
+              "width": "fill_container",
+              "fill": "$olive",
+              "padding": [
+                11,
+                24
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "PAquY",
+                  "name": "Announcement Text",
+                  "fill": "$cream",
+                  "fontFamily": "$f-body",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 1.5,
+                  "content": "SOFT OPENING  ·  HARGA SPESIAL UNTUK MENU PILIHAN  ·  BUKA 09.00–18.00 WIB"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "h6gCwp",
+              "name": "Header",
+              "width": "fill_container",
+              "fill": "$bg",
+              "padding": [
+                20,
+                72
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "pVdLC",
+                  "name": "Brand Logo",
+                  "width": 144,
+                  "height": 66,
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "oRYtj",
+                      "x": 0,
+                      "y": 0,
+                      "name": "Mioru Logo Mark",
+                      "width": 144,
+                      "height": 66,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "images/logo-dark.png",
+                        "mode": "contain"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "z6tlB",
+                  "name": "Navigation",
+                  "gap": 34,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "o03tN",
+                      "name": "Nav Menu",
+                      "fill": "$ink",
+                      "fontFamily": "$f-body",
+                      "fontSize": 14,
+                      "fontWeight": "500",
+                      "content": "Menu"
+                    },
+                    {
+                      "type": "text",
+                      "id": "j11AK",
+                      "name": "Nav Cerita",
+                      "fill": "$ink",
+                      "fontFamily": "$f-body",
+                      "fontSize": 14,
+                      "fontWeight": "500",
+                      "content": "Cerita"
+                    },
+                    {
+                      "type": "text",
+                      "id": "jlF4s",
+                      "name": "Nav Cara Order",
+                      "fill": "$ink",
+                      "fontFamily": "$f-body",
+                      "fontSize": 14,
+                      "fontWeight": "500",
+                      "content": "Cara Order"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Q28x7",
+                      "name": "Nav Kunjungi",
+                      "fill": "$ink",
+                      "fontFamily": "$f-body",
+                      "fontSize": 14,
+                      "fontWeight": "500",
+                      "content": "Kunjungi"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "nF98e",
+                  "name": "Header WhatsApp CTA",
+                  "fill": "$olive",
+                  "cornerRadius": 999,
+                  "padding": [
+                    12,
+                    22
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "TUv7s",
+                      "name": "Header CTA Label",
+                      "fill": "$cream",
+                      "fontFamily": "$f-body",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "content": "Pesan via WhatsApp"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "RUlP6",
+              "name": "Hero",
+              "width": "fill_container",
+              "fill": "$bg",
+              "gap": 40,
+              "padding": [
+                28,
+                72,
+                72,
+                72
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ypmoI",
+                  "name": "Hero Copy",
+                  "width": 696,
+                  "layout": "vertical",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "hxk5o",
+                      "name": "Hero Eyebrow Row",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "Z304mQ",
+                          "name": "Eyebrow Rule",
+                          "width": 30,
+                          "height": 1,
+                          "fill": "$olive"
+                        },
+                        {
+                          "type": "text",
+                          "id": "tdJkU",
+                          "name": "Hero Eyebrow",
+                          "fill": "$olive",
+                          "fontFamily": "$f-body",
+                          "fontSize": 12,
+                          "fontWeight": "600",
+                          "letterSpacing": 1.8,
+                          "content": "MATCHA HOMECAFÉ · KEDUNGGEDE, BANYUMAS"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "rrWya",
+                      "name": "Hero Headline",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "F0Ml3",
+                          "name": "Headline Line 1",
+                          "fill": "$ink",
+                          "fontFamily": "$f-display",
+                          "fontSize": 74,
+                          "fontWeight": "500",
+                          "letterSpacing": -2.2,
+                          "lineHeight": 0.98,
+                          "content": "Matcha murni"
+                        },
+                        {
+                          "type": "text",
+                          "id": "hL6uG",
+                          "name": "Headline Line 2",
+                          "fill": "$olive",
+                          "fontFamily": "$f-display",
+                          "fontSize": 74,
+                          "fontWeight": "500",
+                          "letterSpacing": -2.2,
+                          "fontStyle": "italic",
+                          "lineHeight": 0.98,
+                          "content": "dari Uji, diwhisk"
+                        },
+                        {
+                          "type": "text",
+                          "id": "DIVsp",
+                          "name": "Headline Line 3",
+                          "fill": "$ink",
+                          "fontFamily": "$f-display",
+                          "fontSize": 74,
+                          "fontWeight": "500",
+                          "letterSpacing": -2.2,
+                          "lineHeight": 0.98,
+                          "content": "pelan untuk harimu."
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "lKh6v",
+                      "name": "Hero Description",
+                      "width": 556,
+                      "fill": "$muted",
+                      "fontFamily": "$f-body",
+                      "fontSize": 17,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.6,
+                      "content": "100% pure matcha Uji, Jepang. Cold-whisked tiap gelas dan disajikan dari homecafé kami di Kedunggede, Banyumas.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "tWFCB",
+                      "name": "Hero Actions",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "APxGm",
+                          "name": "Hero Primary Button",
+                          "fill": "$olive",
+                          "cornerRadius": 999,
+                          "padding": [
+                            16,
+                            28
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "LC0dQ",
+                              "name": "Hero Primary Label",
+                              "fill": "$cream",
+                              "fontFamily": "$f-body",
+                              "fontSize": 14,
+                              "fontWeight": "600",
+                              "content": "Pesan via WhatsApp"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "QPNXf",
+                          "name": "Hero Secondary Link",
+                          "padding": [
+                            16,
+                            18
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "QIazC",
+                              "name": "Hero Secondary Label",
+                              "fill": "$ink",
+                              "fontFamily": "$f-body",
+                              "fontSize": 14,
+                              "fontWeight": "600",
+                              "content": "Lihat menu"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "S0uBoa",
+                      "name": "Hero Meta",
+                      "fill": "$muted",
+                      "fontFamily": "$f-body",
+                      "fontSize": 12.5,
+                      "fontWeight": "500",
+                      "content": "Buka 09.00–18.00 WIB   ·   Self-pickup & online order   ·   GrabFood & ShopeeFood"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "PBfPN",
+                  "name": "Hero Visual",
+                  "width": 560,
+                  "height": 640,
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "ecdkR",
+                      "x": 60,
+                      "y": 16,
+                      "name": "Hero Matcha Arch",
+                      "width": 458,
+                      "height": 602,
+                      "effect": {
+                        "type": "shadow",
+                        "shadowType": "outer",
+                        "color": "#28312026",
+                        "offset": {
+                          "x": 0,
+                          "y": 24
+                        },
+                        "blur": 44
+                      },
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "images/classic.jpg",
+                        "mode": "cover"
+                      },
+                      "cornerRadius": [
+                        229,
+                        229,
+                        28,
+                        28
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "VbBz7",
+                      "x": 24,
+                      "y": 424,
+                      "name": "Uji Japan Seal",
+                      "rotation": -8,
+                      "width": 134,
+                      "height": 134,
+                      "effect": {
+                        "type": "shadow",
+                        "shadowType": "outer",
+                        "color": "#28312033",
+                        "offset": {
+                          "x": 0,
+                          "y": 10
+                        },
+                        "blur": 24
+                      },
+                      "stroke": "$bg",
+                      "strokeWidth": 5,
+                      "fill": "$accent",
+                      "cornerRadius": 999,
+                      "layout": "vertical",
+                      "gap": 1,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "m2K5b6",
+                          "name": "Seal Top",
+                          "fill": "$cream",
+                          "fontFamily": "$f-body",
+                          "fontSize": 10.5,
+                          "fontWeight": "700",
+                          "letterSpacing": 1.4,
+                          "content": "100% PURE"
+                        },
+                        {
+                          "type": "text",
+                          "id": "fmHNF",
+                          "name": "Seal Middle",
+                          "fill": "$cream",
+                          "fontFamily": "$f-display",
+                          "fontSize": 27,
+                          "fontWeight": "600",
+                          "lineHeight": 1,
+                          "content": "MATCHA"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Ix59i",
+                          "name": "Seal Bottom",
+                          "fill": "$cream",
+                          "fontFamily": "$f-body",
+                          "fontSize": 10.5,
+                          "fontWeight": "700",
+                          "letterSpacing": 1.4,
+                          "content": "UJI, JAPAN"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "DatJi",
+                      "x": 410,
+                      "y": 46,
+                      "name": "Hero Hand Note",
+                      "rotation": 4,
+                      "width": 142,
+                      "fill": "$ink",
+                      "fontFamily": "$f-hand",
+                      "fontSize": 31,
+                      "fontWeight": "normal",
+                      "lineHeight": 0.95,
+                      "content": "cold-whisked,\nsetiap gelas!",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "vzKQ9",
+                      "x": 528,
+                      "y": 34,
+                      "name": "Hero Sparkle",
+                      "fill": "$gold",
+                      "fontFamily": "$f-body",
+                      "fontSize": 22,
+                      "fontWeight": "normal",
+                      "content": "✦"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "LazM2",
+              "name": "Marquee Ticker",
+              "width": "fill_container",
+              "fill": "$olive",
+              "padding": [
+                18,
+                32
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "VVt93",
+                  "name": "Ticker Text",
+                  "fill": "$cream",
+                  "fontFamily": "$f-body",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 1.8,
+                  "content": "100% PURE MATCHA   ✦   UJI, JAPAN   ✦   COLD-WHISKED   ✦   HOMECAFÉ KEDUNGGEDE   ✦   100% PURE MATCHA   ✦   UJI, JAPAN"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "AFINY",
+              "name": "Story Intro",
+              "width": "fill_container",
+              "fill": "$bg",
+              "gap": 56,
+              "padding": [
+                104,
+                72,
+                88,
+                72
+              ],
+              "justifyContent": "space_between",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "g8dDYb",
+                  "name": "Story Intro Heading Column",
+                  "width": 600,
+                  "layout": "vertical",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "A8HQo",
+                      "name": "Story Eyebrow Row",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "r1vxwi",
+                          "name": "Story Eyebrow Rule",
+                          "width": 30,
+                          "height": 1,
+                          "fill": "$olive"
+                        },
+                        {
+                          "type": "text",
+                          "id": "G1tN3k",
+                          "name": "Story Eyebrow",
+                          "fill": "$olive",
+                          "fontFamily": "$f-body",
+                          "fontSize": 12,
+                          "fontWeight": "600",
+                          "letterSpacing": 1.8,
+                          "content": "DARI KEDUNGGEDE, DENGAN PELAN"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "j9wQy",
+                      "name": "Story Lead",
+                      "fill": "$olive",
+                      "fontFamily": "$f-display",
+                      "fontSize": 58,
+                      "fontWeight": "500",
+                      "letterSpacing": -1.6,
+                      "fontStyle": "italic",
+                      "lineHeight": 1.02,
+                      "content": "Earthy, fresh, vegetal."
+                    },
+                    {
+                      "type": "text",
+                      "id": "YVlmc",
+                      "name": "Story Heading",
+                      "width": 548,
+                      "fill": "$ink",
+                      "fontFamily": "$f-display",
+                      "fontSize": 40,
+                      "fontWeight": "500",
+                      "letterSpacing": -0.8,
+                      "lineHeight": 1.12,
+                      "content": "Tiga rasa yang kami jaga di setiap gelas.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "EbV1Q",
+                      "name": "Story Hand Note Wrap",
+                      "padding": [
+                        12,
+                        0,
+                        0,
+                        0
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "vNmDm",
+                          "name": "Story Hand Note",
+                          "fill": "$muted",
+                          "fontFamily": "$f-hand",
+                          "fontSize": 30,
+                          "fontWeight": "normal",
+                          "content": "small batch, slow whisked."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "c7aIOs",
+                  "name": "Story Intro Copy Column",
+                  "width": 600,
+                  "layout": "vertical",
+                  "gap": 22,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "jVoq4",
+                      "name": "Story Paragraph",
+                      "width": "fill_container",
+                      "fill": "$muted",
+                      "fontFamily": "$f-body",
+                      "fontSize": 17,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.65,
+                      "content": "Mioru adalah matcha homecafé kecil di Kedunggede, Banyumas. Kami memakai 100% pure matcha dari Uji, Jepang, lalu mengocoknya dingin saat dipesan supaya rasa earthy, fresh, dan vegetal-nya tetap utuh.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Jz1Rk",
+                      "name": "Story Point 01",
+                      "width": "fill_container",
+                      "gap": 22,
+                      "padding": [
+                        22,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "i0VtR",
+                          "name": "Story Point Number 01",
+                          "fill": "$olive",
+                          "fontFamily": "$f-display",
+                          "fontSize": 27,
+                          "fontWeight": "500",
+                          "fontStyle": "italic",
+                          "content": "01"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "gaSTW",
+                          "name": "Story Point Copy 01",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "TJhWx",
+                              "name": "Story Point Title 01",
+                              "fill": "$ink",
+                              "fontFamily": "$f-body",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "content": "100% pure matcha, Uji Japan"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Kr3lC",
+                              "name": "Story Point Desc 01",
+                              "width": "fill_container",
+                              "fill": "$muted",
+                              "fontFamily": "$f-body",
+                              "fontSize": 14.5,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.55,
+                              "content": "Profil earthy, fresh, dan vegetal dari matcha murni pilihan.",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "g6ZcA",
+                      "name": "Story Divider 1",
+                      "width": "fill_container",
+                      "height": 1,
+                      "fill": "$line"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "r3Fd8",
+                      "name": "Story Point 02",
+                      "width": "fill_container",
+                      "gap": 22,
+                      "padding": [
+                        22,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ZIv21",
+                          "name": "Story Point Number 02",
+                          "fill": "$olive",
+                          "fontFamily": "$f-display",
+                          "fontSize": 27,
+                          "fontWeight": "500",
+                          "fontStyle": "italic",
+                          "content": "02"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "E2PuNf",
+                          "name": "Story Point Copy 02",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "AcxUf",
+                              "name": "Story Point Title 02",
+                              "fill": "$ink",
+                              "fontFamily": "$f-body",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "content": "Cold-whisked saat dipesan"
+                            },
+                            {
+                              "type": "text",
+                              "id": "M7dQE5",
+                              "name": "Story Point Desc 02",
+                              "width": "fill_container",
+                              "fill": "$muted",
+                              "fontFamily": "$f-body",
+                              "fontSize": 14.5,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.55,
+                              "content": "Dikocok dingin tiap gelas supaya busa halus dan rasanya seimbang.",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "Z59LZ",
+                      "name": "Story Divider 2",
+                      "width": "fill_container",
+                      "height": 1,
+                      "fill": "$line"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ftzmY",
+                      "name": "Story Point 03",
+                      "width": "fill_container",
+                      "gap": 22,
+                      "padding": [
+                        22,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "s692D",
+                          "name": "Story Point Number 03",
+                          "fill": "$olive",
+                          "fontFamily": "$f-display",
+                          "fontSize": 27,
+                          "fontWeight": "500",
+                          "fontStyle": "italic",
+                          "content": "03"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "uYwQC",
+                          "name": "Story Point Copy 03",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "olImw",
+                              "name": "Story Point Title 03",
+                              "fill": "$ink",
+                              "fontFamily": "$f-body",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "content": "Homecafé di Kedunggede"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Dxbcx",
+                              "name": "Story Point Desc 03",
+                              "width": "fill_container",
+                              "fill": "$muted",
+                              "fontFamily": "$f-body",
+                              "fontSize": 14.5,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.55,
+                              "content": "Datang untuk self-pickup atau pesan online; tersedia juga di GrabFood & ShopeeFood.",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "f1wo5",
+              "name": "Menu Section",
+              "width": "fill_container",
+              "fill": "$bg-soft",
+              "layout": "vertical",
+              "gap": 44,
+              "padding": [
+                96,
+                72,
+                92,
+                72
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "AvEwz",
+                  "name": "Menu Header Row",
+                  "width": "fill_container",
+                  "gap": 48,
+                  "justifyContent": "space_between",
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "NvSum",
+                      "name": "Menu Header Copy",
+                      "width": 700,
+                      "layout": "vertical",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "viTYR",
+                          "name": "Menu Eyebrow",
+                          "fill": "$accent",
+                          "fontFamily": "$f-body",
+                          "fontSize": 12,
+                          "fontWeight": "700",
+                          "letterSpacing": 1.8,
+                          "content": "SOFT OPENING MENU"
+                        },
+                        {
+                          "type": "text",
+                          "id": "fh3hn",
+                          "name": "Menu Heading",
+                          "width": "fill_container",
+                          "fill": "$ink",
+                          "fontFamily": "$f-display",
+                          "fontSize": 56,
+                          "fontWeight": "500",
+                          "letterSpacing": -1.6,
+                          "lineHeight": 1.02,
+                          "content": "Lima gelas untuk musim pembuka.",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "e1PPj",
+                      "name": "Menu Header Aside",
+                      "width": 388,
+                      "layout": "vertical",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "YGMZ6",
+                          "name": "Menu Intro",
+                          "width": "fill_container",
+                          "fill": "$muted",
+                          "fontFamily": "$f-body",
+                          "fontSize": 15.5,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.6,
+                          "content": "Harga spesial soft opening untuk menu pilihan. Semua diwhisk dingin saat dipesan.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "K3Mub8",
+                          "name": "Menu Poster Button",
+                          "stroke": "$olive",
+                          "strokeWidth": 1.2,
+                          "cornerRadius": 999,
+                          "padding": [
+                            11,
+                            20
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "xZuaE",
+                              "name": "Menu Poster Button Label",
+                              "fill": "$olive",
+                              "fontFamily": "$f-body",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "content": "Lihat poster menu asli ↗"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Yrt9N",
+                  "name": "Menu Cards",
+                  "width": "fill_container",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "e7EWEf",
+                      "name": "Featured Classic Matcha Latte",
+                      "width": 420,
+                      "height": 768,
+                      "fill": "$surface",
+                      "cornerRadius": 28,
+                      "layout": "vertical",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "KW41O",
+                          "name": "Featured Image Wrap",
+                          "width": 420,
+                          "height": 456,
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "fbD1m",
+                              "x": 0,
+                              "y": 0,
+                              "name": "Featured Drink Photo",
+                              "width": 420,
+                              "height": 456,
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "images/classic.jpg",
+                                "mode": "cover"
+                              }
+                            },
+                            {
+                              "type": "frame",
+                              "id": "xt45g",
+                              "x": 22,
+                              "y": 22,
+                              "name": "Featured Tag",
+                              "fill": "$accent",
+                              "cornerRadius": 999,
+                              "padding": [
+                                8,
+                                14
+                              ],
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "lDw3o",
+                                  "name": "Featured Tag Label",
+                                  "fill": "$cream",
+                                  "fontFamily": "$f-body",
+                                  "fontSize": 10.5,
+                                  "fontWeight": "700",
+                                  "letterSpacing": 1.4,
+                                  "content": "SIGNATURE"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "fAZzV",
+                          "name": "Featured Content",
+                          "width": "fill_container",
+                          "height": "fill_container",
+                          "layout": "vertical",
+                          "gap": 12,
+                          "padding": [
+                            24,
+                            26,
+                            26,
+                            26
+                          ],
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "csHpf",
+                              "name": "Featured Text Group",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 6,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "L1H5ub",
+                                  "name": "Featured Title",
+                                  "fill": "$ink",
+                                  "fontFamily": "$f-display",
+                                  "fontSize": 34,
+                                  "fontWeight": "500",
+                                  "letterSpacing": -0.6,
+                                  "lineHeight": 1.05,
+                                  "content": "Classic Matcha Latte"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "CKshE",
+                                  "name": "Featured Subtitle",
+                                  "fill": "$muted",
+                                  "fontFamily": "$f-body",
+                                  "fontSize": 11,
+                                  "fontWeight": "700",
+                                  "letterSpacing": 1.4,
+                                  "content": "PREMIUM UJI MATCHA"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "pfJlZ",
+                                  "name": "Featured Description",
+                                  "width": "fill_container",
+                                  "fill": "$muted",
+                                  "fontFamily": "$f-body",
+                                  "fontSize": 14.5,
+                                  "fontWeight": "normal",
+                                  "lineHeight": 1.6,
+                                  "content": "Matcha Uji cold-whisked berpadu susu creamy. Lembut, pekat, dan menyegarkan.",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "o3OnHh",
+                              "name": "Featured Spacer",
+                              "width": "fill_container",
+                              "height": "fill_container"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "L4bLw",
+                              "name": "Featured Price and Action",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 12,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "jCwE2",
+                                  "name": "Featured Price Row",
+                                  "gap": 10,
+                                  "alignItems": "end",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "yhEJx",
+                                      "name": "Featured Old Price",
+                                      "fill": "$muted",
+                                      "fontFamily": "$f-body",
+                                      "fontSize": 14,
+                                      "fontWeight": "normal",
+                                      "content": "Rp24.000"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "GVTeB",
+                                      "name": "Featured Price",
+                                      "fill": "$ink",
+                                      "fontFamily": "$f-display",
+                                      "fontSize": 33,
+                                      "fontWeight": "600",
+                                      "lineHeight": 1,
+                                      "content": "Rp22.000"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "ttEBs",
+                                  "name": "Featured Action",
+                                  "fill": "$olive",
+                                  "fontFamily": "$f-body",
+                                  "fontSize": 13.5,
+                                  "fontWeight": "600",
+                                  "content": "Pesan gelas ini →"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Z4bW8",
+                      "name": "Menu Grid",
+                      "width": 852,
+                      "layout": "vertical",
+                      "gap": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "jwInF",
+                          "name": "Menu Row 1",
+                          "width": "fill_container",
+                          "gap": 24,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "r8pJTZ",
+                              "name": "Menu Card - Pistachio Milky",
+                              "width": "fill_container",
+                              "height": 372,
+                              "fill": "$surface",
+                              "cornerRadius": 24,
+                              "layout": "vertical",
+                              "clip": true,
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "e1DNPB",
+                                  "name": "Drink Photo - Pistachio Milky",
+                                  "width": 414,
+                                  "height": 170,
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "images/pistachio.jpg",
+                                    "mode": "cover"
+                                  }
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "j2Wxd",
+                                  "name": "Card Content - Pistachio Milky",
+                                  "width": "fill_container",
+                                  "height": "fill_container",
+                                  "layout": "vertical",
+                                  "padding": [
+                                    14,
+                                    20,
+                                    18,
+                                    20
+                                  ],
+                                  "justifyContent": "space_between",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "LkpxP",
+                                      "name": "Card Text - Pistachio Milky",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": 6,
+                                      "children": [
+                                        {
+                                          "type": "frame",
+                                          "id": "MDVLa",
+                                          "name": "Card Tag - Pistachio Milky",
+                                          "fill": "$accent",
+                                          "cornerRadius": 999,
+                                          "padding": [
+                                            6,
+                                            10
+                                          ],
+                                          "justifyContent": "center",
+                                          "alignItems": "center",
+                                          "children": [
+                                            {
+                                              "type": "text",
+                                              "id": "NhKLS",
+                                              "name": "Card Tag Label - Pistachio Milky",
+                                              "fill": "$cream",
+                                              "fontFamily": "$f-body",
+                                              "fontSize": 9.5,
+                                              "fontWeight": "700",
+                                              "letterSpacing": 1.2,
+                                              "content": "SIGNATURE"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "IaHkS",
+                                          "name": "Card Title - Pistachio Milky",
+                                          "fill": "$ink",
+                                          "fontFamily": "$f-display",
+                                          "fontSize": 25,
+                                          "fontWeight": "500",
+                                          "letterSpacing": -0.4,
+                                          "lineHeight": 1.05,
+                                          "content": "Pistachio Milky"
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "zxMyQ",
+                                          "name": "Card Desc - Pistachio Milky",
+                                          "width": "fill_container",
+                                          "fill": "$muted",
+                                          "fontFamily": "$f-body",
+                                          "fontSize": 13.5,
+                                          "fontWeight": "normal",
+                                          "lineHeight": 1.52,
+                                          "content": "Cold-whisked matcha dengan pistachio milk dan cream, ditaburi matcha crumble.",
+                                          "textGrowth": "fixed-width"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "RMxv0",
+                                      "name": "Card Price Row - Pistachio Milky",
+                                      "gap": 8,
+                                      "alignItems": "end",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "ggoY3",
+                                          "name": "Card Old Price - Pistachio Milky",
+                                          "fill": "$muted",
+                                          "fontFamily": "$f-body",
+                                          "fontSize": 13,
+                                          "fontWeight": "normal",
+                                          "content": "Rp27.000"
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "pOEpp",
+                                          "name": "Card Price - Pistachio Milky",
+                                          "fill": "$ink",
+                                          "fontFamily": "$f-body",
+                                          "fontSize": 21,
+                                          "fontWeight": "700",
+                                          "content": "Rp24.000"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "TKvvl",
+                              "name": "Menu Card - Salted Caramel",
+                              "width": "fill_container",
+                              "height": 372,
+                              "fill": "$surface",
+                              "cornerRadius": 24,
+                              "layout": "vertical",
+                              "clip": true,
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "qt6yh",
+                                  "name": "Drink Photo - Salted Caramel",
+                                  "width": 414,
+                                  "height": 170,
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "images/caramel.jpg",
+                                    "mode": "cover"
+                                  }
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "YX1Cq",
+                                  "name": "Card Content - Salted Caramel",
+                                  "width": "fill_container",
+                                  "height": "fill_container",
+                                  "layout": "vertical",
+                                  "padding": [
+                                    14,
+                                    20,
+                                    18,
+                                    20
+                                  ],
+                                  "justifyContent": "space_between",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "H2S7Q",
+                                      "name": "Card Text - Salted Caramel",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": 6,
+                                      "children": [
+                                        {
+                                          "type": "frame",
+                                          "id": "xl34P",
+                                          "name": "Card Tag - Salted Caramel",
+                                          "fill": "$gold",
+                                          "cornerRadius": 999,
+                                          "padding": [
+                                            6,
+                                            10
+                                          ],
+                                          "justifyContent": "center",
+                                          "alignItems": "center",
+                                          "children": [
+                                            {
+                                              "type": "text",
+                                              "id": "Piuzk",
+                                              "name": "Card Tag Label - Salted Caramel",
+                                              "fill": "$ink",
+                                              "fontFamily": "$f-body",
+                                              "fontSize": 9.5,
+                                              "fontWeight": "700",
+                                              "letterSpacing": 1.2,
+                                              "content": "RECOMMENDED"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "OVVnO",
+                                          "name": "Card Title - Salted Caramel",
+                                          "fill": "$ink",
+                                          "fontFamily": "$f-display",
+                                          "fontSize": 25,
+                                          "fontWeight": "500",
+                                          "letterSpacing": -0.4,
+                                          "lineHeight": 1.05,
+                                          "content": "Salted Caramel"
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "hn6m3",
+                                          "name": "Card Desc - Salted Caramel",
+                                          "width": "fill_container",
+                                          "fill": "$muted",
+                                          "fontFamily": "$f-body",
+                                          "fontSize": 13.5,
+                                          "fontWeight": "normal",
+                                          "lineHeight": 1.52,
+                                          "content": "Matcha cold-whisked yang seimbang dengan caramel manis-gurih, ditaburi caramel crumble.",
+                                          "textGrowth": "fixed-width"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "bX3Kl",
+                                      "name": "Card Price Row - Salted Caramel",
+                                      "gap": 8,
+                                      "alignItems": "end",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "UR98y",
+                                          "name": "Card Old Price - Salted Caramel",
+                                          "fill": "$muted",
+                                          "fontFamily": "$f-body",
+                                          "fontSize": 13,
+                                          "fontWeight": "normal",
+                                          "content": "Rp27.000"
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "r5mpKN",
+                                          "name": "Card Price - Salted Caramel",
+                                          "fill": "$ink",
+                                          "fontFamily": "$f-body",
+                                          "fontSize": 21,
+                                          "fontWeight": "700",
+                                          "content": "Rp24.000"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "P6wi60",
+                          "name": "Menu Row 2",
+                          "width": "fill_container",
+                          "gap": 24,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "bVCwH",
+                              "name": "Menu Card - Ube Cloud Creme",
+                              "width": "fill_container",
+                              "height": 372,
+                              "fill": "$surface",
+                              "cornerRadius": 24,
+                              "layout": "vertical",
+                              "clip": true,
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "mqMmu",
+                                  "name": "Drink Photo - Ube Cloud Creme",
+                                  "width": 414,
+                                  "height": 170,
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "images/ube.jpg",
+                                    "mode": "cover"
+                                  }
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "pNLtb",
+                                  "name": "Card Content - Ube Cloud Creme",
+                                  "width": "fill_container",
+                                  "height": "fill_container",
+                                  "layout": "vertical",
+                                  "padding": [
+                                    14,
+                                    20,
+                                    18,
+                                    20
+                                  ],
+                                  "justifyContent": "space_between",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "B6rJH",
+                                      "name": "Card Text - Ube Cloud Creme",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": 6,
+                                      "children": [
+                                        {
+                                          "type": "frame",
+                                          "id": "XtQMd",
+                                          "name": "Card Tag - Ube Cloud Creme",
+                                          "fill": "$gold",
+                                          "cornerRadius": 999,
+                                          "padding": [
+                                            6,
+                                            10
+                                          ],
+                                          "justifyContent": "center",
+                                          "alignItems": "center",
+                                          "children": [
+                                            {
+                                              "type": "text",
+                                              "id": "JDeIJ",
+                                              "name": "Card Tag Label - Ube Cloud Creme",
+                                              "fill": "$ink",
+                                              "fontFamily": "$f-body",
+                                              "fontSize": 9.5,
+                                              "fontWeight": "700",
+                                              "letterSpacing": 1.2,
+                                              "content": "RECOMMENDED"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "onJjA",
+                                          "name": "Card Title - Ube Cloud Creme",
+                                          "fill": "$ink",
+                                          "fontFamily": "$f-display",
+                                          "fontSize": 25,
+                                          "fontWeight": "500",
+                                          "letterSpacing": -0.4,
+                                          "lineHeight": 1.05,
+                                          "content": "Ube Cloud Creme"
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "cumEd",
+                                          "name": "Card Desc - Ube Cloud Creme",
+                                          "width": "fill_container",
+                                          "fill": "$muted",
+                                          "fontFamily": "$f-body",
+                                          "fontSize": 13.5,
+                                          "fontWeight": "normal",
+                                          "lineHeight": 1.52,
+                                          "content": "Matcha cold-whisked bertemu ube lembut dan creamy, ditaburi matcha crumble.",
+                                          "textGrowth": "fixed-width"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "gKVdP",
+                                      "name": "Card Price Row - Ube Cloud Creme",
+                                      "gap": 8,
+                                      "alignItems": "end",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "yAjOn",
+                                          "name": "Card Old Price - Ube Cloud Creme",
+                                          "fill": "$muted",
+                                          "fontFamily": "$f-body",
+                                          "fontSize": 13,
+                                          "fontWeight": "normal",
+                                          "content": "Rp27.000"
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "e7D6Hy",
+                                          "name": "Card Price - Ube Cloud Creme",
+                                          "fill": "$ink",
+                                          "fontFamily": "$f-body",
+                                          "fontSize": 21,
+                                          "fontWeight": "700",
+                                          "content": "Rp24.000"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "SWxFB",
+                              "name": "Menu Card - Butterfly Cloud Creme",
+                              "width": "fill_container",
+                              "height": 372,
+                              "fill": "$surface",
+                              "cornerRadius": 24,
+                              "layout": "vertical",
+                              "clip": true,
+                              "children": [
+                                {
+                                  "type": "rectangle",
+                                  "id": "rbWae",
+                                  "name": "Drink Photo - Butterfly Cloud Creme",
+                                  "width": 414,
+                                  "height": 170,
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "images/butterfly.jpg",
+                                    "mode": "cover"
+                                  }
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "IDTze",
+                                  "name": "Card Content - Butterfly Cloud Creme",
+                                  "width": "fill_container",
+                                  "height": "fill_container",
+                                  "layout": "vertical",
+                                  "padding": [
+                                    14,
+                                    20,
+                                    18,
+                                    20
+                                  ],
+                                  "justifyContent": "space_between",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "d6Wvj",
+                                      "name": "Card Text - Butterfly Cloud Creme",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": 6,
+                                      "children": [
+                                        {
+                                          "type": "frame",
+                                          "id": "c938y",
+                                          "name": "Card Tag - Butterfly Cloud Creme",
+                                          "fill": "$blue",
+                                          "cornerRadius": 999,
+                                          "padding": [
+                                            6,
+                                            10
+                                          ],
+                                          "justifyContent": "center",
+                                          "alignItems": "center",
+                                          "children": [
+                                            {
+                                              "type": "text",
+                                              "id": "p11IA",
+                                              "name": "Card Tag Label - Butterfly Cloud Creme",
+                                              "fill": "$cream",
+                                              "fontFamily": "$f-body",
+                                              "fontSize": 9.5,
+                                              "fontWeight": "700",
+                                              "letterSpacing": 1.2,
+                                              "content": "SEASONAL · LIMITED WEEKLY"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "jMLSy",
+                                          "name": "Card Title - Butterfly Cloud Creme",
+                                          "fill": "$ink",
+                                          "fontFamily": "$f-display",
+                                          "fontSize": 25,
+                                          "fontWeight": "500",
+                                          "letterSpacing": -0.4,
+                                          "lineHeight": 1.05,
+                                          "content": "Butterfly Cloud Creme"
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "yXs0m",
+                                          "name": "Card Desc - Butterfly Cloud Creme",
+                                          "width": "fill_container",
+                                          "fill": "$muted",
+                                          "fontFamily": "$f-body",
+                                          "fontSize": 13.5,
+                                          "fontWeight": "normal",
+                                          "lineHeight": 1.52,
+                                          "content": "Matcha dengan butterfly pea cloud cream yang segar dan caramel crumble.",
+                                          "textGrowth": "fixed-width"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "K8gURE",
+                                      "name": "Card Price Row - Butterfly Cloud Creme",
+                                      "gap": 8,
+                                      "alignItems": "end",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "vFygy",
+                                          "name": "Card Old Price - Butterfly Cloud Creme",
+                                          "fill": "$muted",
+                                          "fontFamily": "$f-body",
+                                          "fontSize": 13,
+                                          "fontWeight": "normal",
+                                          "content": "Rp28.000"
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "jiblh",
+                                          "name": "Card Price - Butterfly Cloud Creme",
+                                          "fill": "$ink",
+                                          "fontFamily": "$f-body",
+                                          "fontSize": 21,
+                                          "fontWeight": "700",
+                                          "content": "Rp25.000"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "U6zZLS",
+                  "name": "Menu Footnote Row",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "v5bis",
+                      "name": "Menu Footnote",
+                      "fill": "$muted",
+                      "fontFamily": "$f-body",
+                      "fontSize": 12.5,
+                      "fontWeight": "normal",
+                      "content": "Harga dalam Rupiah. Menu soft opening dapat berubah sewaktu-waktu."
+                    },
+                    {
+                      "type": "text",
+                      "id": "C8C7O",
+                      "name": "Menu Poster Link",
+                      "fill": "$olive",
+                      "fontFamily": "$f-body",
+                      "fontSize": 12.5,
+                      "fontWeight": "600",
+                      "content": "Lihat poster menu lengkap ↗"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "bfEsh",
+              "name": "Order Section",
+              "width": "fill_container",
+              "fill": "$olive",
+              "gap": 64,
+              "padding": [
+                96,
+                72,
+                100,
+                72
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "YuGR5",
+                  "name": "Order Copy",
+                  "width": 600,
+                  "layout": "vertical",
+                  "gap": 22,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "iQQzR",
+                      "name": "Order Eyebrow Row",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "m71mvy",
+                          "name": "Order Eyebrow Rule",
+                          "width": 30,
+                          "height": 1,
+                          "fill": "$olive-soft"
+                        },
+                        {
+                          "type": "text",
+                          "id": "XYyyO",
+                          "name": "Order Eyebrow",
+                          "fill": "$olive-soft",
+                          "fontFamily": "$f-body",
+                          "fontSize": 12,
+                          "fontWeight": "700",
+                          "letterSpacing": 1.8,
+                          "content": "CARA ORDER"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "QBYPR",
+                      "name": "Order Heading",
+                      "width": "fill_container",
+                      "fill": "$cream",
+                      "fontFamily": "$f-display",
+                      "fontSize": 60,
+                      "fontWeight": "500",
+                      "letterSpacing": -1.6,
+                      "lineHeight": 1,
+                      "content": "Dari rumah kami,\nke tanganmu.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "GWW6s",
+                      "name": "Order Description",
+                      "width": 548,
+                      "fill": "#E2E1C8",
+                      "fontFamily": "$f-body",
+                      "fontSize": 16.5,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.65,
+                      "content": "Pesan langsung lewat WhatsApp untuk harga reguler, atau ikuti panduan online order dan self-pickup. Kami juga tersedia di GrabFood dan ShopeeFood.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "CMQSm",
+                      "name": "Order Actions",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "OLp9l",
+                          "name": "Order Primary Button",
+                          "fill": "$cream",
+                          "cornerRadius": 999,
+                          "padding": [
+                            16,
+                            27
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "MuofS",
+                              "name": "Order Primary Label",
+                              "fill": "$olive",
+                              "fontFamily": "$f-body",
+                              "fontSize": 14,
+                              "fontWeight": "700",
+                              "content": "Pesan via WhatsApp"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "p2NqCh",
+                          "name": "Order Secondary Button",
+                          "stroke": "$olive-soft",
+                          "strokeWidth": 1,
+                          "cornerRadius": 999,
+                          "padding": [
+                            15,
+                            22
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "eq050",
+                              "name": "Order Secondary Label",
+                              "fill": "$cream",
+                              "fontFamily": "$f-body",
+                              "fontSize": 14,
+                              "fontWeight": "600",
+                              "content": "Panduan cara order ↗"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "ZOKnI",
+                      "name": "Order Contact Note",
+                      "fill": "$olive-soft",
+                      "fontFamily": "$f-body",
+                      "fontSize": 12.5,
+                      "fontWeight": "normal",
+                      "content": "Balas cepat via WhatsApp  ·  0851-5511-3724"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "V37ocT",
+                  "name": "Order Ticket",
+                  "width": 560,
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#1B241266",
+                    "offset": {
+                      "x": 0,
+                      "y": 24
+                    },
+                    "blur": 48
+                  },
+                  "fill": "$surface",
+                  "cornerRadius": 26,
+                  "layout": "vertical",
+                  "padding": [
+                    30,
+                    34,
+                    28,
+                    34
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "k5jqj",
+                      "name": "Ticket Header",
+                      "width": "fill_container",
+                      "padding": [
+                        0,
+                        0,
+                        16,
+                        0
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "i8gMHO",
+                          "name": "Ticket Heading",
+                          "fill": "$olive",
+                          "fontFamily": "$f-body",
+                          "fontSize": 11,
+                          "fontWeight": "700",
+                          "letterSpacing": 1.6,
+                          "content": "CARA ORDER"
+                        },
+                        {
+                          "type": "text",
+                          "id": "q4bpy",
+                          "name": "Ticket Count",
+                          "fill": "$accent",
+                          "fontFamily": "$f-hand",
+                          "fontSize": 25,
+                          "fontWeight": "normal",
+                          "content": "01 — 03"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "a09z6",
+                      "name": "Ticket Top Divider",
+                      "width": "fill_container",
+                      "height": 1,
+                      "fill": "$line"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "pShvq",
+                      "name": "Order Step 01",
+                      "width": "fill_container",
+                      "gap": 20,
+                      "padding": [
+                        20,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Mb225",
+                          "name": "Order Step Number 01",
+                          "fill": "$olive",
+                          "fontFamily": "$f-display",
+                          "fontSize": 37,
+                          "fontWeight": "500",
+                          "fontStyle": "italic",
+                          "lineHeight": 1.05,
+                          "content": "01"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "w9tyM",
+                          "name": "Order Step Copy 01",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Y6QlZ5",
+                              "name": "Order Step Title 01",
+                              "fill": "$ink",
+                              "fontFamily": "$f-body",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "content": "Pilih gelasmu"
+                            },
+                            {
+                              "type": "text",
+                              "id": "qJxUm",
+                              "name": "Order Step Desc 01",
+                              "width": "fill_container",
+                              "fill": "$muted",
+                              "fontFamily": "$f-body",
+                              "fontSize": 14.5,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.55,
+                              "content": "Cek menu soft opening di atas, atau buka poster menu lengkap untuk melihat semua varian.",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "XO3j3",
+                      "name": "Ticket Divider 1",
+                      "width": "fill_container",
+                      "height": 1,
+                      "fill": "$line"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Hg10e",
+                      "name": "Order Step 02",
+                      "width": "fill_container",
+                      "gap": 20,
+                      "padding": [
+                        20,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "CFNd0",
+                          "name": "Order Step Number 02",
+                          "fill": "$olive",
+                          "fontFamily": "$f-display",
+                          "fontSize": 37,
+                          "fontWeight": "500",
+                          "fontStyle": "italic",
+                          "lineHeight": 1.05,
+                          "content": "02"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ehFfP",
+                          "name": "Order Step Copy 02",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "wgYAM",
+                              "name": "Order Step Title 02",
+                              "fill": "$ink",
+                              "fontFamily": "$f-body",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "content": "Chat kami"
+                            },
+                            {
+                              "type": "text",
+                              "id": "KQnUk",
+                              "name": "Order Step Desc 02",
+                              "width": "fill_container",
+                              "fill": "$muted",
+                              "fontFamily": "$f-body",
+                              "fontSize": 14.5,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.55,
+                              "content": "Kirim pesanan lewat WhatsApp. Untuk online order & self-pickup, ikuti panduan di Google Drive.",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "H4sB0",
+                      "name": "Ticket Divider 2",
+                      "width": "fill_container",
+                      "height": 1,
+                      "fill": "$line"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "G8d9wo",
+                      "name": "Order Step 03",
+                      "width": "fill_container",
+                      "gap": 20,
+                      "padding": [
+                        20,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "RX0Pn",
+                          "name": "Order Step Number 03",
+                          "fill": "$olive",
+                          "fontFamily": "$f-display",
+                          "fontSize": 37,
+                          "fontWeight": "500",
+                          "fontStyle": "italic",
+                          "lineHeight": 1.05,
+                          "content": "03"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "k4UenE",
+                          "name": "Order Step Copy 03",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "CkitW",
+                              "name": "Order Step Title 03",
+                              "fill": "$ink",
+                              "fontFamily": "$f-body",
+                              "fontSize": 18,
+                              "fontWeight": "600",
+                              "content": "Ambil atau tunggu di rumah"
+                            },
+                            {
+                              "type": "text",
+                              "id": "QT6g9",
+                              "name": "Order Step Desc 03",
+                              "width": "fill_container",
+                              "fill": "$muted",
+                              "fontFamily": "$f-body",
+                              "fontSize": 14.5,
+                              "fontWeight": "normal",
+                              "lineHeight": 1.55,
+                              "content": "Self-pickup di Kedunggede, atau cek ketersediaan kami di GrabFood dan ShopeeFood.",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "rBd3M",
+                      "name": "Ticket Divider 3",
+                      "width": "fill_container",
+                      "height": 1,
+                      "fill": "$line"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "xEqMd",
+                      "name": "Ticket Footer",
+                      "width": "fill_container",
+                      "padding": [
+                        18,
+                        0,
+                        0,
+                        0
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Y3afMM",
+                          "name": "Ticket Hand Note",
+                          "fill": "$accent",
+                          "fontFamily": "$f-hand",
+                          "fontSize": 29,
+                          "fontWeight": "normal",
+                          "content": "See you in Kedunggede!"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "FRWs5",
+                          "name": "Open Daily Stamp",
+                          "rotation": 6.000000000000001,
+                          "width": 62,
+                          "height": 62,
+                          "fill": "$olive",
+                          "cornerRadius": 999,
+                          "layout": "vertical",
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "u7yS1",
+                              "name": "Stamp Top",
+                              "fill": "$cream",
+                              "fontFamily": "$f-body",
+                              "fontSize": 9.5,
+                              "fontWeight": "700",
+                              "letterSpacing": 1.2,
+                              "content": "OPEN"
+                            },
+                            {
+                              "type": "text",
+                              "id": "XtfmH",
+                              "name": "Stamp Bottom",
+                              "fill": "$cream",
+                              "fontFamily": "$f-body",
+                              "fontSize": 13,
+                              "fontWeight": "700",
+                              "content": "09–18"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "NhfxX",
+              "name": "Visit Section",
+              "width": "fill_container",
+              "fill": "$bg",
+              "gap": 56,
+              "padding": [
+                100,
+                72,
+                96,
+                72
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "IfXUT",
+                  "name": "Visit Copy",
+                  "width": 600,
+                  "layout": "vertical",
+                  "gap": 22,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "VAfaA",
+                      "name": "Visit Eyebrow Row",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "id": "zW0af",
+                          "name": "Visit Eyebrow Rule",
+                          "width": 30,
+                          "height": 1,
+                          "fill": "$olive"
+                        },
+                        {
+                          "type": "text",
+                          "id": "FJKWT",
+                          "name": "Visit Eyebrow",
+                          "fill": "$olive",
+                          "fontFamily": "$f-body",
+                          "fontSize": 12,
+                          "fontWeight": "700",
+                          "letterSpacing": 1.8,
+                          "content": "KUNJUNGI KAMI"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "YzSyZ",
+                      "name": "Visit Heading",
+                      "width": "fill_container",
+                      "fill": "$ink",
+                      "fontFamily": "$f-display",
+                      "fontSize": 60,
+                      "fontWeight": "500",
+                      "letterSpacing": -1.6,
+                      "lineHeight": 1,
+                      "content": "Mampir ke\nKedunggede.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Bued3",
+                      "name": "Visit Description",
+                      "width": 528,
+                      "fill": "$muted",
+                      "fontFamily": "$f-body",
+                      "fontSize": 16.5,
+                      "fontWeight": "normal",
+                      "lineHeight": 1.65,
+                      "content": "Homecafé kecil kami ada di Kedunggede, Banyumas—seberang GSM Kedunggede. Datang untuk self-pickup atau mampir sebentar.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "U1Ojz",
+                      "name": "Visit Info List",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "nALx6",
+                          "name": "Visit Info - ALAMAT",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "padding": [
+                            15,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "aC32E",
+                              "name": "Visit Info Label - ALAMAT",
+                              "fill": "$muted",
+                              "fontFamily": "$f-body",
+                              "fontSize": 11,
+                              "fontWeight": "700",
+                              "letterSpacing": 1.4,
+                              "content": "ALAMAT"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Z9p5Or",
+                              "name": "Visit Info Value - ALAMAT",
+                              "width": "fill_container",
+                              "fill": "$ink",
+                              "fontFamily": "$f-body",
+                              "fontSize": 17,
+                              "fontWeight": "500",
+                              "lineHeight": 1.5,
+                              "content": "Jl. Rumah Sakit No. 13, Karangendep, Kedunggede, Banyumas\nSeberang GSM Kedunggede",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "Wck6v",
+                          "name": "Visit Info Divider 1",
+                          "width": "fill_container",
+                          "height": 1,
+                          "fill": "$line"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "nHSP0",
+                          "name": "Visit Info - JAM BUKA",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "padding": [
+                            15,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "bBp3Y",
+                              "name": "Visit Info Label - JAM BUKA",
+                              "fill": "$muted",
+                              "fontFamily": "$f-body",
+                              "fontSize": 11,
+                              "fontWeight": "700",
+                              "letterSpacing": 1.4,
+                              "content": "JAM BUKA"
+                            },
+                            {
+                              "type": "text",
+                              "id": "zqz89",
+                              "name": "Visit Info Value - JAM BUKA",
+                              "width": "fill_container",
+                              "fill": "$ink",
+                              "fontFamily": "$f-body",
+                              "fontSize": 17,
+                              "fontWeight": "500",
+                              "lineHeight": 1.5,
+                              "content": "09.00–18.00 WIB",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "rectangle",
+                          "id": "W7AmWK",
+                          "name": "Visit Info Divider 2",
+                          "width": "fill_container",
+                          "height": 1,
+                          "fill": "$line"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "GAXuK",
+                          "name": "Visit Info - WHATSAPP",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "padding": [
+                            15,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Q4GEY",
+                              "name": "Visit Info Label - WHATSAPP",
+                              "fill": "$muted",
+                              "fontFamily": "$f-body",
+                              "fontSize": 11,
+                              "fontWeight": "700",
+                              "letterSpacing": 1.4,
+                              "content": "WHATSAPP"
+                            },
+                            {
+                              "type": "text",
+                              "id": "J4BdcS",
+                              "name": "Visit Info Value - WHATSAPP",
+                              "width": "fill_container",
+                              "fill": "$ink",
+                              "fontFamily": "$f-body",
+                              "fontSize": 17,
+                              "fontWeight": "500",
+                              "lineHeight": 1.5,
+                              "content": "0851-5511-3724",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "EBAdp",
+                      "name": "Visit Actions",
+                      "gap": 10,
+                      "padding": [
+                        6,
+                        0,
+                        0,
+                        0
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "r1PKH8",
+                          "name": "Visit Maps Button",
+                          "fill": "$olive",
+                          "cornerRadius": 999,
+                          "padding": [
+                            15,
+                            24
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "sXHX9",
+                              "name": "Visit Maps Label",
+                              "fill": "$cream",
+                              "fontFamily": "$f-body",
+                              "fontSize": 14,
+                              "fontWeight": "600",
+                              "content": "Buka di Google Maps ↗"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ElCcQ",
+                          "name": "Visit Instagram Link",
+                          "padding": [
+                            15,
+                            16
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "EZly5",
+                              "name": "Visit Instagram Label",
+                              "fill": "$ink",
+                              "fontFamily": "$f-body",
+                              "fontSize": 14,
+                              "fontWeight": "600",
+                              "content": "Ikuti Instagram"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Ik5ny",
+                  "name": "Visit Poster Visual",
+                  "width": 600,
+                  "height": 680,
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "PBAnl",
+                      "x": 112,
+                      "y": 30,
+                      "name": "Poster Back Sheet",
+                      "rotation": 4,
+                      "width": 372,
+                      "height": 620,
+                      "fill": "$olive",
+                      "cornerRadius": 20
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "KmvFd",
+                      "x": 62,
+                      "y": 2,
+                      "name": "Original Soft Opening Poster",
+                      "width": 372,
+                      "height": 661,
+                      "effect": {
+                        "type": "shadow",
+                        "shadowType": "outer",
+                        "color": "#28312038",
+                        "offset": {
+                          "x": 0,
+                          "y": 22
+                        },
+                        "blur": 44
+                      },
+                      "stroke": "$bg",
+                      "strokeWidth": 6,
+                      "strokeAlignment": "inner",
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "images/menu-poster.webp",
+                        "mode": "cover"
+                      },
+                      "cornerRadius": 16
+                    },
+                    {
+                      "type": "text",
+                      "id": "mUDI8",
+                      "x": 448,
+                      "y": 76,
+                      "name": "Poster Hand Note",
+                      "rotation": 5,
+                      "width": 146,
+                      "fill": "$accent",
+                      "fontFamily": "$f-hand",
+                      "fontSize": 31,
+                      "fontWeight": "normal",
+                      "lineHeight": 0.95,
+                      "content": "poster menu\nasli kami!",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "CUtGU",
+                      "x": 542,
+                      "y": 48,
+                      "name": "Poster Sparkle",
+                      "fill": "$gold",
+                      "fontFamily": "$f-body",
+                      "fontSize": 22,
+                      "fontWeight": "normal",
+                      "content": "✦"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "g42FqK",
+              "name": "Footer",
+              "width": "fill_container",
+              "fill": "#283120",
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "KK2iv",
+                  "name": "Footer CTA Band",
+                  "width": "fill_container",
+                  "gap": 48,
+                  "padding": [
+                    86,
+                    72,
+                    62,
+                    72
+                  ],
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "scytV",
+                      "name": "Footer CTA Heading",
+                      "width": 760,
+                      "fill": "$cream",
+                      "fontFamily": "$f-display",
+                      "fontSize": 60,
+                      "fontWeight": "500",
+                      "letterSpacing": -1.6,
+                      "lineHeight": 1.02,
+                      "content": "Sudah siap untuk\ngelaus pertamamu?",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "NbApD",
+                      "name": "Footer CTA Actions",
+                      "width": 350,
+                      "layout": "vertical",
+                      "gap": 14,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "znZ9R",
+                          "name": "Footer CTA Button",
+                          "fill": "$cream",
+                          "cornerRadius": 999,
+                          "padding": [
+                            17,
+                            30
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "aYbe0",
+                              "name": "Footer CTA Button Label",
+                              "fill": "$olive",
+                              "fontFamily": "$f-body",
+                              "fontSize": 14,
+                              "fontWeight": "700",
+                              "content": "Pesan via WhatsApp"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "uqQwY",
+                          "name": "Footer CTA Note",
+                          "fill": "$olive-soft",
+                          "fontFamily": "$f-body",
+                          "fontSize": 12.5,
+                          "fontWeight": "normal",
+                          "content": "Atau sapa kami di WhatsApp 0851-5511-3724"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "X4G1K",
+                  "name": "Footer Divider Container",
+                  "width": "fill_container",
+                  "padding": [
+                    0,
+                    72
+                  ],
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "K4dO9",
+                      "name": "Footer Divider",
+                      "width": "fill_container",
+                      "height": 1,
+                      "fill": "$line-dark"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "aRVwp",
+                  "name": "Footer Main",
+                  "width": "fill_container",
+                  "gap": 40,
+                  "padding": [
+                    48,
+                    72,
+                    44,
+                    72
+                  ],
+                  "justifyContent": "space_between",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "d415T",
+                      "name": "Footer Brand",
+                      "width": 340,
+                      "layout": "vertical",
+                      "gap": 14,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Uu21i",
+                          "name": "Footer Logo",
+                          "width": 176,
+                          "height": 80,
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "Sk37s",
+                              "x": 0,
+                              "y": 0,
+                              "name": "Footer Logo Mark",
+                              "width": 176,
+                              "height": 80,
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "images/logo-cream.png",
+                                "mode": "contain"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "J2o7Ja",
+                          "name": "Footer Brand Copy",
+                          "width": 296,
+                          "fill": "$olive-soft",
+                          "fontFamily": "$f-body",
+                          "fontSize": 14.5,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.65,
+                          "content": "Matcha homecafé dari Kedunggede, Banyumas. 100% pure matcha Uji, Jepang, cold-whisked tiap gelas.",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "jxqb3",
+                          "name": "Footer Social Row",
+                          "gap": 18,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "hkHzA",
+                              "name": "Footer Instagram",
+                              "fill": "$cream",
+                              "fontFamily": "$f-body",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "content": "Instagram ↗"
+                            },
+                            {
+                              "type": "text",
+                              "id": "G91wGX",
+                              "name": "Footer TikTok",
+                              "fill": "$cream",
+                              "fontFamily": "$f-body",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "content": "TikTok ↗"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "KvJMJ",
+                      "name": "Footer Column - Jelajahi",
+                      "width": 160,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ET0ou",
+                          "name": "Footer Column Title - Jelajahi",
+                          "fill": "$olive-soft",
+                          "fontFamily": "$f-body",
+                          "fontSize": 11,
+                          "fontWeight": "700",
+                          "letterSpacing": 1.5,
+                          "content": "JELAJAHI"
+                        },
+                        {
+                          "type": "text",
+                          "id": "B34ZfZ",
+                          "name": "Footer Link - Menu",
+                          "fill": "$cream",
+                          "fontFamily": "$f-body",
+                          "fontSize": 14.5,
+                          "fontWeight": "normal",
+                          "content": "Menu"
+                        },
+                        {
+                          "type": "text",
+                          "id": "S1CMvu",
+                          "name": "Footer Link - Cerita",
+                          "fill": "$cream",
+                          "fontFamily": "$f-body",
+                          "fontSize": 14.5,
+                          "fontWeight": "normal",
+                          "content": "Cerita"
+                        },
+                        {
+                          "type": "text",
+                          "id": "kb5tt",
+                          "name": "Footer Link - Cara Order",
+                          "fill": "$cream",
+                          "fontFamily": "$f-body",
+                          "fontSize": 14.5,
+                          "fontWeight": "normal",
+                          "content": "Cara Order"
+                        },
+                        {
+                          "type": "text",
+                          "id": "YrIjC",
+                          "name": "Footer Link - Kunjungi",
+                          "fill": "$cream",
+                          "fontFamily": "$f-body",
+                          "fontSize": 14.5,
+                          "fontWeight": "normal",
+                          "content": "Kunjungi"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "BK4U1",
+                      "name": "Footer Column - Kontak",
+                      "width": 220,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "DSMt8",
+                          "name": "Footer Column Title - Kontak",
+                          "fill": "$olive-soft",
+                          "fontFamily": "$f-body",
+                          "fontSize": 11,
+                          "fontWeight": "700",
+                          "letterSpacing": 1.5,
+                          "content": "KONTAK"
+                        },
+                        {
+                          "type": "text",
+                          "id": "PmtxW",
+                          "name": "Footer Link - WhatsApp",
+                          "fill": "$cream",
+                          "fontFamily": "$f-body",
+                          "fontSize": 14.5,
+                          "fontWeight": "normal",
+                          "content": "WhatsApp"
+                        },
+                        {
+                          "type": "text",
+                          "id": "AhvWx",
+                          "name": "Footer Link - Instagram",
+                          "fill": "$cream",
+                          "fontFamily": "$f-body",
+                          "fontSize": 14.5,
+                          "fontWeight": "normal",
+                          "content": "Instagram"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Dcorp",
+                          "name": "Footer Link - TikTok",
+                          "fill": "$cream",
+                          "fontFamily": "$f-body",
+                          "fontSize": 14.5,
+                          "fontWeight": "normal",
+                          "content": "TikTok"
+                        },
+                        {
+                          "type": "text",
+                          "id": "egXha",
+                          "name": "Footer Link - Linktree",
+                          "fill": "$cream",
+                          "fontFamily": "$f-body",
+                          "fontSize": 14.5,
+                          "fontWeight": "normal",
+                          "content": "Linktree"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "X42pD",
+                      "name": "Footer Column - Kunjungi",
+                      "width": 270,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "UDEiv",
+                          "name": "Footer Column Title - Kunjungi",
+                          "fill": "$olive-soft",
+                          "fontFamily": "$f-body",
+                          "fontSize": 11,
+                          "fontWeight": "700",
+                          "letterSpacing": 1.5,
+                          "content": "KUNJUNGI"
+                        },
+                        {
+                          "type": "text",
+                          "id": "IB8A0",
+                          "name": "Footer Address",
+                          "width": "fill_container",
+                          "fill": "$cream",
+                          "fontFamily": "$f-body",
+                          "fontSize": 14.5,
+                          "fontWeight": "normal",
+                          "lineHeight": 1.6,
+                          "content": "Jl. Rumah Sakit No. 13, Karangendep, Kedunggede, Banyumas",
+                          "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "NhwZO",
+                          "name": "Footer Hours",
+                          "fill": "$olive-soft",
+                          "fontFamily": "$f-body",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "content": "Buka 09.00–18.00 WIB"
+                        },
+                        {
+                          "type": "text",
+                          "id": "R3Co3",
+                          "name": "Footer Delivery",
+                          "fill": "$olive-soft",
+                          "fontFamily": "$f-body",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "content": "GrabFood · ShopeeFood"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "p5y4sD",
+                  "name": "Footer Bottom Divider Wrap",
+                  "width": "fill_container",
+                  "padding": [
+                    0,
+                    72
+                  ],
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "MprHe",
+                      "name": "Footer Bottom Divider",
+                      "width": "fill_container",
+                      "height": 1,
+                      "fill": "$line-dark"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "FBsOU",
+                  "name": "Footer Bottom",
+                  "width": "fill_container",
+                  "padding": [
+                    22,
+                    72,
+                    28,
+                    72
+                  ],
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "XcUeI",
+                      "name": "Footer Copyright",
+                      "fill": "$olive-soft",
+                      "fontFamily": "$f-body",
+                      "fontSize": 12.5,
+                      "fontWeight": "normal",
+                      "content": "© 2026 Mioru Matcha. Dibuat dengan pelan di Kedunggede."
+                    },
+                    {
+                      "type": "text",
+                      "id": "AeyS3",
+                      "name": "Footer Tagline",
+                      "fill": "$olive-soft",
+                      "fontFamily": "$f-body",
+                      "fontSize": 12.5,
+                      "fontWeight": "normal",
+                      "content": "Whisked & served in Kedunggede, Banyumas."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "bg": {
+      "type": "color",
+      "value": "#F3F1D8"
+    },
+    "bg-soft": {
+      "type": "color",
+      "value": "#E9E7CC"
+    },
+    "surface": {
+      "type": "color",
+      "value": "#FBF9ED"
+    },
+    "olive": {
+      "type": "color",
+      "value": "#3B472C"
+    },
+    "ink": {
+      "type": "color",
+      "value": "#283120"
+    },
+    "muted": {
+      "type": "color",
+      "value": "#626B54"
+    },
+    "cream": {
+      "type": "color",
+      "value": "#F7F4E2"
+    },
+    "accent": {
+      "type": "color",
+      "value": "#D34B32"
+    },
+    "gold": {
+      "type": "color",
+      "value": "#D89A22"
+    },
+    "blue": {
+      "type": "color",
+      "value": "#6E8398"
+    },
+    "line": {
+      "type": "color",
+      "value": "#D6D3B4"
+    },
+    "line-dark": {
+      "type": "color",
+      "value": "#5C674C"
+    },
+    "olive-soft": {
+      "type": "color",
+      "value": "#C9D3A8"
+    },
+    "f-display": {
+      "type": "string",
+      "value": "Fraunces"
+    },
+    "f-body": {
+      "type": "string",
+      "value": "DM Sans"
+    },
+    "f-hand": {
+      "type": "string",
+      "value": "Caveat"
+    }
+  },
+  "fileToken": "08fb3693-d1e6-4e0f-8669-8ed1c7dbf1c7"
+}
